@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://c0h16u5r7qfrv"]
+
+[ext_resource type="Shader" uid="uid://xs6e24piycbq" path="res://assets/chapter_01/spaces/world_space/materials/shaders/world_space.gdshader" id="1_vlgpx"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_vlgpx")

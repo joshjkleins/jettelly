@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://b68ytnu2ue1vb"]
+
+[ext_resource type="ArrayMesh" uid="uid://bbm2mb8jqy0qc" path="res://assets/chapter_01/custom_mesh/custom_quad.obj" id="1_fdl65"]
+
+[node name="Node3D" type="Node3D"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_fdl65")

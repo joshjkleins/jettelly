@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://bkd0u2nd5k04m"]
+
+[ext_resource type="PackedScene" uid="uid://dedb61kypowr4" path="res://assets/chapter_01/spaces/world_space/meshes/tree_mesh.fbx" id="1_6ckjx"]
+[ext_resource type="ArrayMesh" uid="uid://ecjnqtsywdk6" path="res://assets/chapter_01/spaces/world_space/meshes/tree.tres" id="2_64uba"]
+
+[node name="tree_mesh" instance=ExtResource("1_6ckjx")]
+
+[node name="geo_tree_013" parent="." index="0"]
+mesh = ExtResource("2_64uba")
